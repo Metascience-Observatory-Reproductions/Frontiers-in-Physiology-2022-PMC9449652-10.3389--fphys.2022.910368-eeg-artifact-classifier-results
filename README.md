@@ -12,6 +12,10 @@
 
 Morteza Zangeneh Soroush, Parisa Tahvilian, Mohammad Hossein Nasirpour, Keivan Maghooli, Khosro Sadeghniiat-Haghighi, Sepide Vahid Harandi, Zeinab Abdollahi, Ali Ghazizadeh, Nader Jafarnia Dabanloo. "EEG artifact removal using sub-space decomposition, nonlinear dynamics, stationary wavelet transform and machine learning algorithms". *Frontiers in Physiology* 13: 910368 (2022). DOI: [10.3389/fphys.2022.910368](https://doi.org/10.3389/fphys.2022.910368). Europe PMC: [PMC9449652](https://europepmc.org/article/PMC/PMC9449652).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 4 (`PMC9449652-table4.csv` transcribes it, all 48 rows; the length and classifier labels are repeated on every row) has one row per signal length (10, 30, 60 s), classifier (MLP, KNN (K = 20), Bayes, Ensemble) and metric (Acc, Sen, Spc, Per), and one column per dataset (SCEEG, SSCEEG1, SSCEEG2, RCEEG). Each cell is "mean ± SD".
@@ -186,7 +190,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
